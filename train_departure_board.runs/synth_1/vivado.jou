@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Fri Oct 10 15:19:27 2025
+# Process ID         : 21020
+# Current directory  : C:/Users/User/Desktop/Programs/verilog HDL/train_departure_board/train_departure_board.runs/synth_1
+# Command line       : vivado.exe -log src_code.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source src_code.tcl
+# Log file           : C:/Users/User/Desktop/Programs/verilog HDL/train_departure_board/train_departure_board.runs/synth_1/src_code.vds
+# Journal file       : C:/Users/User/Desktop/Programs/verilog HDL/train_departure_board/train_departure_board.runs/synth_1\vivado.jou
+# Running On         : NullPhantom
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26100
+# Processor Detail   : AMD Ryzen 9 7940HS w/ Radeon 780M Graphics     
+# CPU Frequency      : 3993 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 16
+# Host memory        : 33595 MB
+# Swap memory        : 6174 MB
+# Total Virtual      : 39769 MB
+# Available Virtual  : 16615 MB
+#-----------------------------------------------------------
+source src_code.tcl -notrace
